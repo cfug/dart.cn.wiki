@@ -1,0 +1,23 @@
+# 维护文档与上游同步
+
+## 准备内容
+
+- 维护者 fork 的项目地址，类似：https://github.com/username/dartlang-cn
+- CFUG 上游文档：git@github.com:cfug/dartlang-cn.git
+- Dart 上游文档：git@github.com:dart-lang/site-www.git
+
+## 环境配置
+
+安装 Git 之后，执行如下命令：
+```
+git clone git@github.com/username/dartlang-cn
+cd dartlang-cn
+git remote add cfug git@github.com:cfug/dartlang-cn.git
+git remote add dart git@github.com:dart-lang/site-www.git
+git fetch cfug
+git fetch flutter
+git pull cfug master
+git push
+git pull dart master
+```
+接下来处理冲突的文档，然后执行 push 命令，接着是到页面发起 Pull Request。
