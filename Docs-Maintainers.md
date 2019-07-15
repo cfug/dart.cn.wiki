@@ -15,7 +15,7 @@ cd dartlang-cn
 git remote add cfug git@github.com:cfug/dartlang-cn.git
 git remote add dart git@github.com:dart-lang/site-www.git
 git fetch cfug
-git fetch flutter
+git fetch dart
 git pull cfug master
 git push
 git pull dart master
