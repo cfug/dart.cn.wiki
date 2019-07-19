@@ -1,6 +1,6 @@
 # 协作流程
 
-任务总览文档：https://docs.qq.com/sheet/DWU93d2VuR053dGZt
+任务总览文档：https://shimo.im/sheets/6pmkxQY8yvJTlANr/xRsqq
 
 ## 项目参与总流程
 1. Fork 本项目
