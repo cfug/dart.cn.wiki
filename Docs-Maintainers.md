@@ -2,7 +2,7 @@
 
 ## 准备内容
 
-- 维护者 fork 的项目地址，类似：```https://github.com/username/dart.cn````
+- 维护者 fork 的项目地址，类似：```https://github.com/username/dart.cn```
 - CFUG 上游文档：```git@github.com:cfug/dart.cn.git```
 - Dart 上游文档：```git@github.com:dart-lang/site-www.git```
 
