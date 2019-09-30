@@ -2,17 +2,17 @@
 
 ## 准备内容
 
-- 维护者 fork 的项目地址，类似：https://github.com/username/dartlang-cn
-- CFUG 上游文档：git@github.com:cfug/dartlang-cn.git
+- 维护者 fork 的项目地址，类似：https://github.com/username/dart.cn
+- CFUG 上游文档：git@github.com:cfug/dart.cn.git
 - Dart 上游文档：git@github.com:dart-lang/site-www.git
 
 ## 环境配置
 
 安装 Git 之后，执行如下命令：
 ```
-git clone git@github.com/username/dartlang-cn
+git clone git@github.com/username/dart.cn
 cd dartlang-cn
-git remote add cfug git@github.com:cfug/dartlang-cn.git
+git remote add cfug git@github.com:cfug/dart.cn.git
 git remote add dart git@github.com:dart-lang/site-www.git
 git fetch cfug
 git fetch dart
