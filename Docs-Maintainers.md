@@ -11,7 +11,7 @@
 安装 Git 之后，执行如下命令：
 ```
 git clone git@github.com/username/dart.cn
-cd dartlang-cn
+cd dart.cn
 git remote add cfug git@github.com:cfug/dart.cn.git
 git remote add dart git@github.com:dart-lang/site-www.git
 git fetch cfug
