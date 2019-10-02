@@ -4,13 +4,13 @@
 
 ## 项目参与总流程
 1. Fork 本项目
-1. 在 [Issue 区](https://github.com/cfug/dartlang-cn/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%BE%85%E7%BF%BB%E8%AF%91) 认领翻译/校对
+1. 在 [Issue 区](https://github.com/cfug/dart.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%BE%85%E7%BF%BB%E8%AF%91) 认领翻译/校对
 1. 完成翻译/校对
 1. 发 Pull Request
-1. （可选）到 [PR 区](https://github.com/cfug/dartlang-cn/pulls)协助发表评论和建议
+1. （可选）到 [PR 区](https://github.com/cfug/dart.cn/pulls)协助发表评论和建议
 
 ### 翻译任务认领
-1. 查阅 [Issue 区](https://github.com/cfug/dartlang-cn/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%BE%85%E7%BF%BB%E8%AF%91)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
+1. 查阅 [Issue 区](https://github.com/cfug/dart.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%BE%85%E7%BF%BB%E8%AF%91)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
 1. 确定自己的时间和内容预期之后，留言提出要认领这个任务，并给出预计完成时间。
 1. Maintainers 一般会在 24 小时之内回复，得到回复确认之后，任务认领成功。
 
@@ -36,7 +36,7 @@
 
 - 中英文之间加入空格
 - 链接前后加入空格
-- 注意 [专有名词](https://github.com/cfug/dartlang-cn/wiki/Glossary) 的翻译方法
+- 注意 [专有名词](https://github.com/cfug/dart.cn/wiki/Glossary) 的翻译方法
 - 英文的里用斜体表示着重说明的部分，中文里使用加粗来标示 `_英文着重_` `**中文着重部分**`
 - 英文里使用复数表示的内容，中文里可以使用单数
 - 英文标点是句号的，中文翻译根据语意使用逗号或者句号
@@ -62,7 +62,7 @@
 
 1. 一次 PR 只能包含一个文件
 2. PR 标题格式：
-> `[翻译完成] 路径/文件名.md（请复制完整路径名，如 dartlang-cn/src/docs/***.md）`，如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
+> `[翻译完成] 路径/文件名.md（请复制完整路径名，如 dart.cn/src/docs/***.md）`，如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
 3. PR Message 内容格式： 
 
 > 翻译完成 文件名.md
