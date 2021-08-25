@@ -1,30 +1,4 @@
-## 欢迎
+_Moved Permanently_ to https://github.com/cfug/flutter.cn/wiki .
 
-Dart 开发者们，欢迎你！
-
-感谢对 Dart 中文文档本地化项目的兴趣，本项目由 CFUG 社区发起，众多国内一线公司 Dart/Flutter 开发者支持，首先感谢所有人的时间！
-
-为了帮助 Dart/Flutter 在国内获得更快的普及和应用，我们特别发起了 Dart 中文文档的本地化工作。深入了解 Dart 语言可以帮助更好的拓宽开发者们的视野，同时可以更好的帮助和理解 Flutter app 开发，我们的目标是为了促进更多来自中国开发者们对 Dart 和 Flutter 的贡献，使开源项目变得更好。
-
-本翻译项目计划预计 9 月 10 日正式启动。
-
-## 感谢
-
-特别感谢来自北京的开发者 [@amisare](https://github.com/amisare) 维护和更新 Dart 中文文档数年之久，也是这样的 [偶然的一个机会](https://github.com/cfug/dartlang-cn/issues/3) 使得本项目提前启动和推进，我们在感谢所有即将参与我们的志愿者的时间之前，特别感谢一下 @amisare！
-
-## 开始
-
-**参与要求**
-
-- 了解 Dart 开发语言，有 Flutter 使用经历
-- 有较好的 **中文表述能力** 和英文文档阅读能力
-- 有计算机和编程背景，优秀的沟通、协作能力，解决问题的能力和耐心
-- 每周 3 小时以上的时间参与翻译
-
-不论背景如何，开源的社区敬重「贡献」和「态度」，希望你是那个可以与开源一路同行的人，也希望在这个翻译项目里，你可以收获很多。
-
-[开始参与我们](https://github.com/cfug/dartlang-cn/wiki/Working-Process)。
-
-谢谢你的时间！
-
-CFUG 社区本地化小组
+***
+CFUG 社区本地化小组。2021.08.25
