@@ -18,7 +18,7 @@ git fetch cfug
 git fetch dart
 git pull cfug master
 git push
-git pull dart master
+git pull dart main
 ```
 接下来处理冲突的文档，然后执行 push 命令，接着是到页面发起 Pull Request。
 
