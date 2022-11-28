@@ -52,3 +52,19 @@ export TOOL_DIR=/workspaces/dart.cn/tools
 ```terminal
 sh ./tools/test.sh
 ```
+4. 打开项目目录下的 `tmp` 文件夹，查看 log 信息 
+
+11/28 sync 里出现了这样的代码测试报错:
+```
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:64 excerpt not found for "misc/lib/articles/io/io_timer_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:100 excerpt not found for "misc/lib/articles/io/io_file_system_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:131 excerpt not found for "misc/lib/articles/io/io_random_access_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:168 excerpt not found for "misc/lib/articles/io/io_stream_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:208 excerpt not found for "misc/lib/articles/io/io_process_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:241 excerpt not found for "misc/lib/articles/io/io_process_transform_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:272 excerpt not found for "misc/lib/articles/io/io_process_stdio_test.dart"
+Error: /workspaces/dart.cn//src/_articles/libraries/dart-io.md:303 excerpt not found for "misc/lib/articles/io/io_http_server_test.dart"
+Processed 178 Dart/Jade/Markdown files: 0 out of 849 fragments needed updating.
+```
+
+同步文档的时候知道这个 dart-io.md 文档是被删除了，所以我先检查一下这个文件是否没有被删除。
