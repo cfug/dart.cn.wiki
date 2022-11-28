@@ -33,3 +33,22 @@ git commit
 git push
 ```
 某次的 [log](https://gist.github.com/chenglu/358c7fa2f0bbd90ec69cde11049d45ea)
+
+## 常见 CI 问题修复
+
+如果是链接检查不通过，可能是因为上游对文档的修改我们没有及时调整，可以根据 CI 的输出直接修改文档。
+
+如果是一些代码跑不通而导致的 CI 错误，一般我们就在本地跑一下测试，看看输出内容里的提醒。
+
+### Codespaces 里执行代码测试脚本
+
+1. 安装 Dart
+2. 设定 `BASE_DIR` 和 `TOOL_DIR` 环境变量
+```terminal
+export BASE_DIR=/workspaces/dart.cn
+export TOOL_DIR=/workspaces/dart.cn/tools
+```
+3. 执行代码测试脚本
+```terminal
+sh ./tools/test.sh
+```
