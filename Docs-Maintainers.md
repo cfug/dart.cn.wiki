@@ -16,7 +16,7 @@ git remote add cfug https://github.com/cfug/dart.cn.git
 git remote add dart https://github.com/dart-lang/site-www.git
 git fetch cfug
 git fetch dart
-git pull cfug master
+git pull cfug main
 git push
 git pull dart main
 ```
