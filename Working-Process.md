@@ -4,13 +4,13 @@
 
 ## 项目参与总流程
 1. Fork 本项目
-1. 在 [Issue 区](https://github.com/cfug/dart.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%BE%85%E7%BF%BB%E8%AF%91) 认领翻译/校对
+1. 在 [Issue 区](https://github.com/cfug/dart.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%22Status%3A+%E5%BE%85%E7%BF%BB%E8%AF%91%22) 认领翻译/校对
 1. 完成翻译/校对
 1. 发 Pull Request
 1. （可选）到 [PR 区](https://github.com/cfug/dart.cn/pulls)协助发表评论和建议
 
 ### 翻译任务认领
-1. 查阅 [Issue 区](https://github.com/cfug/dart.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%E5%BE%85%E7%BF%BB%E8%AF%91)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
+1. 查阅 [Issue 区](https://github.com/cfug/dart.cn/issues?q=is%3Aopen+is%3Aissue+label%3A%22Status%3A+%E5%BE%85%E7%BF%BB%E8%AF%91%22)，查看待翻译任务，可以通过任务时间和文档类型等 Label 过滤任务。
 1. 确定自己的时间和内容预期之后，留言提出要认领这个任务，并给出预计完成时间。
 1. Maintainers 一般会在 24 小时之内回复，得到回复确认之后，任务认领成功。
 
@@ -42,13 +42,13 @@
 - 英文标点是句号的，中文翻译根据语意使用逗号或者句号
 - 英文里列举内容使用逗号，中文翻译时应更换为顿号
 - (加分项) 翻译的中文与原始英文断行保持一致
-- [查看更多](https://github.com/cfug/flutter.cn/wiki/Chinese-Typography-Guide)
+- [查看更多](https://github.com/cfug/flutter.cn/wiki/%E4%B8%AD%E6%96%87%E6%96%87%E6%A1%88%E6%8E%92%E7%89%88%E6%8C%87%E5%8D%97-(Chinese-Typography-Guide))
 
 **Markdown 翻译排版**
 
 我们为网站加入了中英文对照以帮助更好的理解文档和发现问题，其原理是助航扫描 Markdown 的脚本，当脚本检测到英文的时候，会按照其一定格式来查看下一行是否有中文翻译，并进行双语合并。
 
-详见：[文档格式要求](https://github.com/cfug/flutter.cn/wiki/Translation-Spec)
+详见：[文档格式要求](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%A0%BC%E5%BC%8F-(Translation-Spec))
 
 我们的重点是翻译创作的结果，格式上的问题请不要吝惜你的提问，我们非常乐意回答。
 
@@ -62,9 +62,7 @@
 
 1. 一次 PR 只能包含一个文件
 2. PR 标题格式：
-> `[翻译完成] 路径/文件名.md（请复制完整路径名，如 dart.cn/src/docs/***.md）`，如：[PR 标题示例](https://github.com/cfug/flutter.cn/pull/4)
+> `[完成翻译] 路径/文件名.md（请复制完整路径名，如 /src/docs/***.md）`，如：[PR 标题示例](https://github.com/cfug/dart.cn/pull/349)
 3. PR Message 内容格式： 
 
-> 翻译完成 文件名.md
-> 
-> 完成 Issue #Issue编号
+> Resolve #Issue编号
