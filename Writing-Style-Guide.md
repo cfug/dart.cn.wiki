@@ -1,1 +1,0 @@
-[翻译总要求-(Translation-Guide)](https://github.com/cfug/flutter.cn/wiki/%E7%BF%BB%E8%AF%91%E6%80%BB%E8%A6%81%E6%B1%82-(Translation-Guide))
