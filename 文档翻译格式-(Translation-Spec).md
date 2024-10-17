@@ -1,0 +1,1 @@
+[文档翻译格式 (Translation Spec)](https://github.com/cfug/flutter.cn/wiki/%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91%E6%A0%BC%E5%BC%8F-(Translation-Spec))
