@@ -80,4 +80,4 @@
 [PR 区]: https://github.com/cfug/dart.cn/pulls
 [中文文案排版指南 (Chinese Typography Guide)]: https://github.com/cfug/flutter.cn/wiki/中文文案排版指南-(Chinese-Typography-Guide)
 [文档翻译格式 (Translation Spec)]: https://github.com/cfug/flutter.cn/wiki/文档翻译格式-(Translation-Spec)
-[PR 示例]: https://github.com/cfug/dart.cn/pull/349
+[PR 示例]: https://github.com/cfug/flutter.cn/pull/1107
