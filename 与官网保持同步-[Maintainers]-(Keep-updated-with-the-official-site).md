@@ -22,6 +22,7 @@ git pull dart main
 ```
 接下来处理冲突的文档，然后执行 push 命令，接着是到页面发起 Pull Request。
 
+<!--
 远程 module 更新的冲突操作：
 ```
 git submodule # 查看目标的子模块
@@ -33,6 +34,7 @@ git commit
 git push
 ```
 某次的 [log](https://gist.github.com/chenglu/358c7fa2f0bbd90ec69cde11049d45ea)
+-->
 
 ## 常见 CI 问题修复
 
